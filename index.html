@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="referrer" content="no-referrer">
+<title>Video library · Risk Management Consultants</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJpc2sgTWFuYWdlbWVudCBDb25zdWx0YW50cyAoUk1DKSBFbWJsZW0iPgogIDx0aXRsZT5SaXNrIE1hbmFnZW1lbnQgQ29uc3VsdGFudHMgKFJNQyk8L3RpdGxlPgogIDxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzOCIgaGVpZ2h0PSIzOCIgcng9IjUiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzFFMjU2RiIgc3Ryb2tlLXdpZHRoPSIxLjI1Ii8+CiAgPCEtLSAyIFZpYnJhbnQgQnJhbmQgT3JhbmdlICgjRjU3QjAwKSB1cHdhcmQgY2hldnJvbnMgLS0+CiAgPHBhdGggZD0iTTIwIDMuMiBMMjQuNCA3LjYgUTI1LjYgOC44IDI1LjYgMTAuNiBMMjUuNiAxNC4yIEwyMCA4LjYgTDE0LjQgMTQuMiBMMTQuNCAxMC42IFExNC40IDguOCAxNS42IDcuNiBaIiBmaWxsPSIjRjU3QjAwIi8+CiAgPHBhdGggZD0iTTIwIDEzLjQgTDI0LjQgMTcuOCBRMjUuNiAxOS4wIDI1LjYgMjAuOCBMMjUuNiAyNC40IEwyMCAxOC44IEwxNC40IDI0LjQgTDE0LjQgMjAuOCBRMTQuNCAxOS4wIDE1LjYgMTcuOCBaIiBmaWxsPSIjRjU3QjAwIi8+CiAgPCEtLSAzIFJveWFsIEluZGlnby1CbHVlICgjMUUyNTZGKSBvdXRlciBjaGV2cm9ucyAobGVmdCwgcmlnaHQsIGJvdHRvbSkgLS0+CiAgPHBhdGggZD0iTTMuMiAyMCBMNy42IDE1LjYgUTguOCAxNC40IDEwLjYgMTQuNCBMMTQuMCAxNC40IEw4LjQgMjAgTDE0LjAgMjUuNiBMMTAuNiAyNS42IFE4LjggMjUuNiA3LjYgMjQuNCBaIiBmaWxsPSIjMUUyNTZGIi8+CiAgPHBhdGggZD0iTTM2LjggMjAgTDMyLjQgMTUuNiBRMzEuMiAxNC40IDI5LjQgMTQuNCBMMjYuMCAxNC40IEwzMS42IDIwIEwyNi4wIDI1LjYgTDI5LjQgMjUuNiBRMzEuMiAyNS42IDMyLjQgMjQuNCBaIiBmaWxsPSIjMUUyNTZGIi8+CiAgPHBhdGggZD0iTTIwIDM2LjggTDI0LjQgMzIuNCBRMjUuNiAzMS4yIDI1LjYgMjkuNCBMMjUuNiAyNS42IEwyMCAzMS4yIEwxNC40IDI1LjYgTDE0LjQgMjkuNCBRMTQuNCAzMS4yIDE1LjYgMzIuNCBaIiBmaWxsPSIjMUUyNTZGIi8+Cjwvc3ZnPgo=">
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(inter.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:swap;src:url(manrope.woff2) format("woff2")}
+:root{--ink:#0f2441;--slate:#455a73;--line:#d2dce6;--amber:#f58414;--rust:#a34504;--paper:#f4f7fb;font:100%/1.45 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ol{margin:0}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none;min-height:2.75rem}
+button{border:0;padding:0;background:transparent}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #2384cd;outline-offset:3px}
+svg{flex:none;display:block}
+header{background:white;border-bottom:1px solid var(--line)}
+.wrap{width:min(92.5%,92rem);margin-inline:auto}
+.top,.brand,.options,.switch,.switch button,.toolbar,.selected,#mp4,.heading,#sequence,.step{display:flex;align-items:center}
+.top,.toolbar,.heading{justify-content:space-between}
+.top{gap:1rem;padding-block:1.1rem;flex-wrap:wrap}
+.brand{gap:.55rem;color:#20225c;font:800 1.86rem/1 Manrope,sans-serif;letter-spacing:-.04em}
+h1{color:var(--ink);font-size:1.28rem;letter-spacing:-.035em;margin-left:.5rem;padding-left:1rem;border-left:1px solid #b5c4d6;line-height:1.3}
+.options{gap:1.1rem;flex-wrap:wrap}
+.switch{padding:.24rem;gap:.2rem;border-radius:.8rem;background:#edf2f7}
+.switch button{border-radius:.55rem;font-size:.87rem;color:var(--slate);padding:.55rem .9rem;justify-content:center;gap:.47rem;font-weight:650}
+.switch button:hover{background:#dce5ef}
+.switch button[aria-pressed=true]{background:var(--ink);color:white;box-shadow:0 2px 4px #0b2b5420}
+.switch button[aria-pressed=true] svg{color:#ffab52}
+.switch [lang=ur]{font-family:"Segoe UI",sans-serif;font-size:1rem;font-weight:600;line-height:1}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(20.5rem,28%,25rem);gap:clamp(1.3rem,2.45vw,2.4rem);align-items:start;padding-block:clamp(1.15rem,2.3vw,2.4rem)}
+section,aside,.selected{min-width:0}
+#stage{background:#061423;border-radius:1rem;overflow:hidden;box-shadow:0 8px 18px #15284a12;scroll-margin-top:1rem}
+video{display:block;aspect-ratio:16/9;width:100%;height:auto;max-height:74vh;max-height:74dvh;object-fit:contain}
+#stage[data-format=tall] video,#stage[data-format=feed] video{height:min(72vh,48rem);height:min(72dvh,48rem);aspect-ratio:auto}
+video:fullscreen{height:100%!important;max-height:none!important}
+#warning{color:#7c300e;background:#ffedd8;margin-top:.7rem;padding:.85rem;border-radius:.5rem}
+.toolbar{margin-block:1.2rem 1.4rem;gap:1rem;flex-wrap:wrap}
+.selected{flex-direction:column;align-items:start;gap:.3rem}
+#meta{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--rust);font-weight:720;line-height:1.6}
+h2{font:800 clamp(1.4rem,1rem + 1.25vw,2.15rem)/1.18 Manrope,system-ui,sans-serif;letter-spacing:-.037em;text-wrap:balance}
+#mp4{gap:.5rem;background:var(--ink);color:white;font-weight:630;font-size:.85rem;padding:.7rem 1rem;border-radius:.6rem}
+#mp4:hover{background:#203f63}
+.heading{gap:.8rem;margin-bottom:.55rem}
+.heading h2{font-size:1.32rem}
+#total{font:500 .9rem Inter,sans-serif;font-variant-numeric:tabular-nums;color:var(--slate);margin-left:.45rem}
+#sequence{font-size:.85rem;color:var(--rust);font-weight:700;gap:.55rem;padding:.45rem .7rem;border-radius:.5rem}
+#sequence:hover{background:#ffecdb}
+#sequence:before{content:"";border:.37rem solid transparent;border-left:.6rem solid currentColor;border-right:0}
+#sequence[aria-pressed=true]:before{border:.32rem solid currentColor}
+ol{list-style:none;padding:0}
+#list{padding-right:.4rem;max-height:min(82vh,58rem);max-height:min(82dvh,58rem);overflow:auto;scrollbar-width:thin;scrollbar-color:#a8bcd1 transparent}
+#list li+li{margin-top:.3rem}
+.row{display:grid;grid-template-columns:1.2rem 3.5rem 1fr;gap:.69rem;text-align:left;width:100%;align-items:center;padding:.52rem .67rem;border:1px solid transparent;border-radius:.75rem}
+.row strong{font-size:.9rem;letter-spacing:-.015em;line-height:1.37;display:block;font-weight:660}
+.row:focus-visible{outline-offset:-3px}
+.row b,.row small,.step b{font-size:.8rem;color:var(--slate);font-weight:550;font-variant-numeric:tabular-nums}
+.row:hover,.step:hover{background:#e9eff5}
+.row[aria-current=true]{background:white;border-color:#c3d1e0;box-shadow:inset .22rem 0 0 var(--amber)}
+.row[aria-current=true] b,.step[aria-current=true] b{color:var(--rust);font-weight:740}
+.row img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:98% center;background:#122a44;border-radius:.44rem}
+.timing{border-top:1px solid var(--line);padding-block:1.05rem}
+h3{font-size:1.02rem;font-weight:700;letter-spacing:-.01em;margin-bottom:.72rem}
+#scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15.3rem),1fr));gap:.52rem}
+.step{gap:.68rem;border-radius:.54rem;font-size:.83rem;font-weight:580;padding:.54rem .77rem;background:#fff;border:1px solid #cfdae6;text-align:left;width:100%;height:100%}
+.step b{letter-spacing:-.025em}
+.step[aria-current=true]{color:#703410;background:#fff3e6;border-color:#eeb67f}
+@media(max-width:72rem){.options{gap:.55rem}.switch button{padding-inline:.65rem}.top{gap:.7rem}.wrap{width:95%}}
+@media(max-width:62rem){
+ .wrap{width:92%}.top{justify-content:space-between}.options{display:contents}.format{width:100%}.format button{flex:1;white-space:nowrap}
+ main{display:block}aside{border-top:1px solid var(--line);padding-block-start:.7rem}
+ #list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18.8rem),1fr));max-height:none;overflow:visible;padding:0;gap:.3rem}
+ #list li+li{margin:0}
+}
+@media(max-width:38rem){
+ .brand{font-size:1.52rem;gap:.36rem}.brand svg{width:1.8rem}h1{font-size:1rem;padding-left:.55rem;margin-left:.27rem}
+ .top{padding-block:.85rem;gap:.7rem}.switch button{padding-inline:.53rem;font-size:.78rem}
+ .format button{flex-direction:column;gap:.25rem;padding:.45rem .18rem;font-size:.73rem}
+ #stage{border-radius:.67rem}
+ #stage[data-format=tall] video{aspect-ratio:9/16;height:auto;max-height:70vh;max-height:70dvh}
+ #stage[data-format=feed] video{aspect-ratio:4/5;height:auto;max-height:70vh;max-height:70dvh}
+ .toolbar{margin-block:1rem;gap:.85rem}#mp4{padding-inline:.75rem;font-size:.8rem}#meta{font-size:.7rem}
+ .timing{padding-block:1rem}#scenes{gap:.37rem;grid-template-columns:repeat(2,1fr)}
+ .step{flex-direction:column;gap:.18rem;align-items:start;font-size:.76rem;padding:.5rem .62rem}.step b{font-size:.71rem}
+}
+@media(max-width:23rem){.brand h1{display:none}.format button{font-size:.664rem}}
+
+.top{padding-block:1rem}
+#guideButton,#print{display:flex;align-items:center;gap:.55rem;border-radius:.6rem;border:1px solid #bfccda;background:#fff;color:var(--ink);font-weight:650;font-size:.94rem;padding:.55rem .95rem}
+#guideButton:hover,#print:hover,#dismiss:hover{background:#eef3f9}
+.options{display:flex;justify-content:space-between;margin-bottom:1.1rem;gap:.5rem}
+.switch{background:#e6ecf4;border-radius:.72rem}
+.switch button{padding:.5rem .72rem;font-size:.89rem}
+.format button[data-format=web]{order:-1}
+#stage{outline:1px solid #10284812}
+#mp4{font-size:.94rem;justify-content:center}
+#weight{font-weight:500;font-size:.83rem;color:#d4e6fb;padding-left:.65rem;border-left:1px solid #ffffff55;margin-left:.25rem}
+#meta{font-size:.82rem}
+.toolbar{justify-content:space-between}
+.heading{min-height:3.25rem;margin-bottom:1.1rem}
+#sequence{font-size:.93rem}
+#list{max-height:76vh}
+.row{padding:.55rem .67rem;grid-template-columns:1.25rem 3.9rem 1fr}
+.row strong,.step{font-size:.94rem}
+summary{font-weight:680;cursor:pointer;padding:.7rem 0;width:fit-content}
+summary::marker{color:var(--rust)}
+.timing{padding-top:.25rem}
+#scenes{margin-top:.35rem}
+#guide{border:none;width:min(92%,43rem);max-height:88dvh;border-radius:1.2rem;padding:0 1.65rem 1.65rem;color:var(--ink);line-height:1.55;overscroll-behavior:contain}
+#guide::backdrop{background:#071830aa}
+body:has(dialog[open]){overflow:hidden}
+.guideTop{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:white;padding:1rem 0 .8rem;border-bottom:1px solid var(--line)}
+#dismiss{width:2.8rem;font-size:1.8rem;line-height:1;border-radius:.5rem}
+#guide p,.instructions,.formats{color:#354b64}
+#guide p{margin:1rem 0}
+#guide h3{margin:1.4rem 0 .55rem;font-size:1.14rem}
+.instructions{list-style:decimal;padding-left:1.45rem}
+.instructions li{padding-left:.2rem;margin-bottom:.48rem}
+.instructions li::marker{color:var(--rust);font-weight:700}
+#guide strong{color:var(--ink)}
+.formats>div{display:grid;grid-template-columns:3rem 1fr;align-items:center;gap:.8rem;border-top:1px solid var(--line);padding:.74rem 0}
+.formats i{aspect-ratio:var(--ratio);height:2.85rem;max-width:100%;justify-self:center;border:2px solid #425f82;background:#eff5fb;border-radius:.26rem}
+.formats>div:nth-child(-n+2) i{height:auto;width:2.85rem}
+.formats small{display:block;color:var(--rust);font-weight:600;font-size:.875rem}
+@media(min-width:62.01rem) and (max-width:76rem){.switch button{padding-inline:.52rem}.format svg{display:none}.wrap{width:95%}main{gap:1rem}}
+@media(max-width:62rem){.format{width:auto}.options{flex-wrap:wrap}#list{max-height:none}.heading{margin-bottom:.55rem}}
+@media(max-width:47rem){.format{width:100%}.format button{flex-direction:column;gap:.3rem;font-size:.875rem;padding:.4rem .15rem}.options{margin-bottom:.85rem;gap:.6rem}.options .switch:first-child{width:100%}.options .switch:first-child button{flex:1}.top{gap:.3rem}.brand h1{font-size:1rem}#guideButton{font-size:.875rem;padding:.45rem .6rem}.brand{font-size:1.38rem}.brand svg{width:1.6rem}#mp4{width:100%}.step{font-size:.88rem}#guide{padding:0 1rem 1rem}}
+@media(max-width:28rem){.format button{white-space:normal;line-height:1.16;flex:auto}.format svg{display:none}.brand h1{margin:0;padding-left:.4rem}.switch.format button{font-size:.83rem}.format{gap:0}#guideButton{gap:.26rem}#guideButton svg{width:1rem}}
+@media print{
+ body:has(dialog[open]){overflow:visible;background:white}
+ body>header,body>main,#dismiss,#print{display:none!important}
+ #guide[open]{position:static;margin:0;padding:0;width:100%;max-width:none;max-height:none;height:auto;overflow:visible;font-size:10pt;line-height:1.3}
+ #guide::backdrop{background:none}.guideTop{position:static;padding:0 0 .5rem}#guideTitle:before{content:"RMC • "}#guide h3{margin:.8rem 0 .3rem}.formats>div{padding:.4rem 0;break-inside:avoid}#guide p{margin:.65rem 0}
+}
+
+
+[hidden]{display:none!important}
+#message{padding-block:4rem;font-size:1.15rem}
+#stage{position:relative}
+#progress{position:absolute;inset:0;display:grid;place-items:center;background:#06142388;color:white;font-weight:650}
+#progress button{background:white;color:var(--ink);border-radius:.6rem;padding:.7rem 1rem}
+#mp4[aria-disabled=true]{background:#4a617a;cursor:progress}
+#retry{text-decoration:underline;font-weight:700}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+ <div class="brand"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true">
+  <path fill="#20225c" d="M0 32 11 21H21L10 32l11 11H11zm64 0L53 21H43l11 11-11 11h10zM21 43l11 11 11-11v10L32 64 21 53Z"/>
+  <path fill="#f47d0b" d="M21 11 32 0l11 11v10L32 10 21 21zm0 20 11-11 11 11v10L32 30 21 41z"/>
+ </svg>RMC <h1>Video library</h1></div>
+ <button hidden id="guideButton" aria-haspopup="dialog"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></svg>Video guide</button>
+</div></header>
+<p class="wrap" id="message" role="status">Opening video library…</p><main class="wrap" hidden>
+ <section aria-labelledby="title">
+ <div class="options">
+ <div class="switch" role="group" aria-label="Narration language">
+  <button data-lang="EN" aria-pressed="true">English</button>
+  <button data-lang="UR" aria-pressed="false" aria-label="Urdu">Urdu <span lang="ur" dir="rtl">اردو</span></button>
+ </div>
+ <div class="switch format" role="group" aria-label="Video format">
+  <button data-format="wide" title="16:9 · 1920 × 1080">YouTube</button>
+  <button data-format="tall" title="9:16 · 1080 × 1920">Reels &amp; Shorts</button>
+  <button data-format="feed" title="4:5 · 1080 × 1350">Feed</button>
+  <button data-format="web" title="16:9 · 1280 × 720">Web</button>
+ </div>
+ </div>
+  <div id="stage"><video id="player" controls playsinline preload="metadata" width="1920" height="1080"></video><div role="status" id="progress" hidden></div></div>
+  <p role="alert" id="warning" hidden>This video could not load. Check your connection and try again. <button id="retry">Retry</button></p>
+  <div class="toolbar">
+    <div class="selected" aria-live="polite" aria-atomic="true"><p id="meta"></p><h2 id="title"></h2></div>
+    <a download id="mp4"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download MP4 <span id="weight"></span></a>
+  </div>
+  <details class="timing"><summary>Jump to a scene</summary><ol id="scenes"></ol></details>
+ </section>
+ <aside aria-labelledby="collection">
+   <div class="heading"><h2 id="collection">12 videos <span id="total"></span></h2>
+    <button id="sequence" aria-pressed="false">Play all</button>
+   </div>
+   <ol id="list"></ol>
+ </aside>
+ <noscript>Enable JavaScript to watch and download the videos.</noscript>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle" closedby="any">
+ <div class="guideTop"><h2 id="guideTitle">Video guide</h2><button autofocus id="dismiss" aria-label="Close guide">×</button></div>
+ <p>Each of the 12 RMC videos comes in English and Urdu, with four formats per language. All 96 files are MP4s.</p>
+ <h3>Watch and download</h3>
+ <ol class="instructions">
+  <li>Choose a video from the list or select <strong>Play all</strong> to start from the introduction.</li>
+  <li>Choose <strong>English</strong> or <strong>Urdu</strong> for the narration. On-screen text stays in English. Switch languages or formats to compare the same moment, or use <strong>Jump to a scene</strong>.</li>
+  <li>Wait for the video to load. Check the language and size below the player. <strong>Download MP4</strong> saves the version you selected. If it opens in a new tab on your phone, use the browser’s share menu to save it to Files.</li>
+ </ol>
+ <h3>Which format should I use?</h3>
+ <div class="formats">
+  <div><i style="--ratio:16/9"></i><div><strong>Web</strong><small>1280 × 720 · 16:9</small>Website embeds, quick previews and WhatsApp. The smaller file loads faster.</div></div>
+  <div><i style="--ratio:16/9"></i><div><strong>YouTube</strong><small>1920 × 1080 · 16:9</small>YouTube, presentations and large screens. Same framing and audio as Web, with sharper detail.</div></div>
+  <div><i style="--ratio:9/16"></i><div><strong>Reels &amp; Shorts</strong><small>1080 × 1920 · 9:16</small>Full-screen vertical video for Instagram Reels, YouTube Shorts and Stories.</div></div>
+  <div><i style="--ratio:4/5"></i><div><strong>Feed</strong><small>1080 × 1350 · 4:5</small>Portrait posts for Instagram, Facebook and LinkedIn feeds.</div></div>
+ </div>
+ <p>Keep the full library link private. Anyone with it can download the videos. Upload the downloaded MP4 directly to keep the original quality. File names end in EN for English or UR for Urdu.</p>
+ <button id="print">Print or save guide as PDF</button>
+</dialog>
+<script>
+'use strict';
+(async()=>{
+ const message=document.getElementById('message');
+ const raw=location.hash.slice(1);
+ const missing='Open the complete link you received to access the video library.';
+ if(!/^[a-f0-9]{64}$/.test(raw)){message.textContent=missing;return}
+ const key=await crypto.subtle.importKey('raw',Uint8Array.from(raw.match(/../g),h=>parseInt(h,16)),'AES-GCM',false,['decrypt']);
+ async function readFile(id,signal,report){
+  const response=await fetch(id,{signal});
+  if(!response.ok)throw new Error('File unavailable');
+  let buffer;
+  const size=Number(response.headers.get('content-length'));
+  if(report&&response.body&&size>0&&size<40000000&&!response.headers.get('content-encoding')){
+   const reader=response.body.getReader();
+   let n=0;buffer=new Uint8Array(size);
+   for(;;){
+    const {done,value}=await reader.read();if(done)break;
+    buffer.set(value,n);n+=value.length;report(Math.floor(n*100/size));
+   }
+  }else buffer=new Uint8Array(await response.arrayBuffer());
+  return crypto.subtle.decrypt({name:'AES-GCM',iv:buffer.subarray(0,12),additionalData:new TextEncoder().encode(id)},key,buffer.subarray(12));
+ }
+ let films;
+ try{films=JSON.parse(new TextDecoder().decode(await readFile('library.bin')))}
+ catch(e){message.textContent=e.name==='OperationError'?missing:'Could not load the library. Check your connection and refresh the page.';return}
+ const covers=new Map();
+ function poster(id){
+  if(!covers.has(id))covers.set(id,readFile(id).then(data=>URL.createObjectURL(new Blob([data],{type:'image/jpeg'}))).catch(()=>{covers.delete(id);return ''}));
+  return covers.get(id);
+ }
+ message.hidden=true;
+ document.querySelector('main').hidden=false;
+ document.getElementById('guideButton').hidden=false;
+ let transfer,currentURL;
+
+const el = id => document.getElementById(id);
+const player=el('player'), stage=el('stage'), list=el('list'), sceneList=el('scenes');
+const formats=[...document.querySelectorAll('button[data-format]')], languages=[...document.querySelectorAll('button[data-lang]')];
+const formatNames={wide:'YouTube',web:'Web',feed:'Feed',tall:'Reels-Shorts'};
+const sizes={wide:[1920,1080],tall:[1080,1920],feed:[1080,1350],web:[1280,720]};
+const labels={EN:'English',UR:'Urdu'};
+let index=0, lang='EN', format='web', playlist=false, pending=null, generation=0;
+const pad=n=>String(n).padStart(2,'0');
+function clock(s){return Math.floor(s/60)+':'+pad(s%60)}
+const icons=['M3 5h18v14H3z M10 9l4.5 3-4.5 3z','M6 2h12v20H6z M11 18.5h2','M5 3.5h14v17H5z','M2 4h20v13H2z M12 17v3 M7 20h10'];
+formats.forEach((b,i)=>{
+ b.insertAdjacentHTML('afterbegin','<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="'+icons[i]+'"/></svg>');
+ b.onclick=()=>swap(lang,b.dataset.format);
+});
+languages.forEach(b=>b.onclick=()=>swap(b.dataset.lang,format));
+el('total').textContent=clock(Math.round(films.reduce((n,f)=>n+f.duration,0)));
+function showPlayer(){
+ const rect=stage.getBoundingClientRect();
+ if(rect.top<0||rect.bottom>innerHeight)stage.scrollIntoView({block:'start'});
+}
+const rows=films.map((film,i)=>{
+ const row=document.createElement('button'), li=document.createElement('li');
+ row.className='row';
+ row.setAttribute('aria-label','Play '+film.name);
+ row.innerHTML='<b>'+pad(i+1)+'</b><img alt="" width="72" height="72" loading="lazy" decoding="async"><span><strong></strong><small>'+clock(Math.round(film.duration))+'</small></span>';
+ poster(film.poster.web).then(url=>{if(url)row.querySelector('img').src=url});
+ row.querySelector('strong').textContent=film.name;
+ row.onclick=()=>{openFilm(i,0,true);showPlayer()};
+ li.append(row);list.append(li);return row;
+});
+function setPlaylist(on){
+ playlist=on;
+ el('sequence').textContent=on?'Stop playlist':'Play all';
+ el('sequence').setAttribute('aria-pressed',String(on));
+}
+function play(){
+ const g=generation;
+ player.play().catch(error=>{if(g===generation&&error.name!=='AbortError')setPlaylist(false)});
+}
+function highlight(){
+ let active=-1;
+ films[index].cues[lang].forEach((cue,i)=>{if(cue.at<=player.currentTime+.02)active=i});
+ [...sceneList.children].forEach((li,i)=>{
+  if(i===active)li.firstChild.setAttribute('aria-current','true');
+  else li.firstChild.removeAttribute('aria-current');
+ });
+}
+function refreshScenes(film){
+ sceneList.replaceChildren();
+ film.cues[lang].forEach(cue=>{
+  const li=document.createElement('li'), button=document.createElement('button'), label=document.createElement('b');
+  const ticks=Math.floor(cue.at*10);
+  label.textContent=clock(Math.floor(ticks/10))+'.'+(ticks%10);
+  button.className='step';button.dataset.time=cue.at;
+  button.append(label,document.createTextNode(cue.title));
+  button.onclick=()=>{
+   if(pending){pending.time=cue.at;pending.playing=true;}if(!currentURL){showPlayer();return;}
+   if(player.readyState>0)player.currentTime=cue.at;
+   play();showPlayer();
+  };
+  li.append(button);sceneList.append(li);
+ });
+}
+async function openFilm(i,time,playing){
+ const version=++generation;
+ const film=films[index=i];
+ const path=film.files[format][lang], [w,h]=sizes[format];
+ const rate=player.playbackRate;
+ const request=pending={time,playing};
+ transfer?.abort();transfer=new AbortController();
+ const progress=el('progress');
+ progress.hidden=false;progress.textContent='Loading video…';
+ player.removeAttribute('src');player.removeAttribute('poster');player.load();
+ if(currentURL)URL.revokeObjectURL(currentURL);
+ currentURL=null;
+ player.pause();
+ el('warning').hidden=true;
+ rows.forEach((row,j)=>j===index?row.setAttribute('aria-current','true'):row.removeAttribute('aria-current'));
+ if(list.scrollHeight>list.clientHeight){
+  const box=list.getBoundingClientRect(),row=rows[i].getBoundingClientRect();
+  if(row.bottom>box.bottom)list.scrollTop+=row.bottom-box.bottom;
+  else if(row.top<box.top)list.scrollTop-=box.top-row.top;
+ }
+ languages.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
+ formats.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.format===format)));
+ el('title').textContent=film.name;
+ el('meta').textContent=labels[lang]+' audio  ·  '+formats.find(b=>b.dataset.format===format).textContent+'  ·  '+w+' × '+h;
+ el('mp4').removeAttribute('href');el('mp4').setAttribute('aria-disabled','true');
+ el('weight').textContent=(film.bytes[format][lang]/1e6).toFixed(1)+' MB';
+ el('mp4').download='RMC-'+film.topic+'-'+formatNames[format]+'-'+lang+'.mp4';
+ el('mp4').setAttribute('aria-label','Download MP4, '+film.name+', '+labels[lang]+', '+formatNames[format]+', '+el('weight').textContent);
+ stage.dataset.format=format;
+ player.width=w;player.height=h;
+ player.setAttribute('aria-label',film.name+' · '+labels[lang]+' narration');
+ poster(film.poster[format==='wide'?'web':format]).then(url=>{if(generation===version&&url)player.poster=url});
+ player.onloadedmetadata=()=>{
+  if(generation!==version)return;
+  player.playbackRate=rate;
+  if(request.time>0&&request.time<player.duration)player.currentTime=request.time;
+  pending=null;
+  highlight();
+ };
+ refreshScenes(film);
+ try{
+  const data=await readFile(path,transfer.signal,pct=>{
+   if(generation===version)progress.textContent='Loading video · '+pct+'%';
+  });
+  if(generation!==version)return;
+  currentURL=URL.createObjectURL(new Blob([data],{type:'video/mp4'}));
+  el('mp4').href=currentURL;el('mp4').removeAttribute('aria-disabled');
+  progress.hidden=true;
+  player.src=currentURL;player.load();
+  if(request.playing)play();
+ }catch(error){
+  if(generation!==version)return;
+  progress.hidden=true;el('warning').hidden=false;setPlaylist(false);
+ }
+}
+function swap(nextLang,nextFormat){
+ if(nextLang===lang&&nextFormat===format)return;
+ const time=player.ended?0:(pending?.time??player.currentTime);
+ const playing=pending?.playing??!player.paused;
+ lang=nextLang;format=nextFormat;
+ openFilm(index,time,playing);
+}
+el('sequence').onclick=()=>{
+ setPlaylist(!playlist);
+ if(!playlist){if(pending)pending.playing=false;return player.pause();}
+ openFilm(0,0,true);showPlayer();
+};
+player.onended=()=>{
+ if(!playlist)return;
+ if(index===films.length-1)return setPlaylist(false);
+ openFilm(index+1,0,true);
+};
+player.onerror=()=>{if(player.error){el('warning').hidden=false;setPlaylist(false)}};
+player.ontimeupdate=highlight;
+const guide=el('guide');
+el('guideButton').onclick=()=>{
+ player.pause();
+ if(pending)pending.playing=false;guide.showModal();
+ guide.scrollTop=0;
+};
+el('dismiss').onclick=()=>guide.close();
+el('print').onclick=()=>window.print();
+el('retry').onclick=()=>openFilm(index,0,false);
+openFilm(0,0,false);
+})().catch(()=>{document.getElementById('message').textContent='Please use the complete link in a current browser with JavaScript enabled.'});
+</script>
+</body>
+</html>
